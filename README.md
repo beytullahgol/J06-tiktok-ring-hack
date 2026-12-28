@@ -1,6 +1,6 @@
 # 💍 J06 TikTok Ring Hack
 
-**J06 Bluetooth yüzüğü** sabit TikTok kumandası olmaktan çıkarıp; **sunum kumandasına, kablosuz klavye/fareye, e-kitap/video kaydırıcıya ve mini oyun koluna** dönüştüren hazır yazılım (**Beytu Ring v2.2**) ve taşınabilir Windows kontrol uygulaması (**Beytu Ring Studio**).
+**J06 Bluetooth yüzüğü** sabit TikTok kumandası olmaktan çıkarıp; **sunum kumandasına, kablosuz klavye/fareye, e-kitap/video kaydırıcıya ve mini oyun koluna** dönüştüren hazır yazılım (**Beytu Ring v2.3**) ve taşınabilir Windows kontrol uygulaması (**Beytu Ring Studio**).
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Dosya / Klasör | Ne İşe Yarar? |
 |---|---|
-| `firmware/beytu_ring_v2.2_flash_256kb.bin` | Yüzüğe yüklenecek hazır yazılım (**Beytu Ring v2.2**) |
+| `firmware/beytu_ring_v2.3_flash_256kb.bin` | Yüzüğe yüklenecek hazır yazılım (**Beytu Ring v2.3**) |
 | `pc_app/BeytuRingManager.exe` | Windows kontrol ve yükleme uygulaması *(kurulum gerektirmez)* |
 | `pc_app/jl-uboot-tool/` | `BeytuRingManager.exe` ile aynı klasörde durması gereken yardımcı araç |
 | `esp32_uboot_key/j06_uboot_key.ino` | İlk kurulum için ESP32 Arduino kodu |
@@ -82,7 +82,7 @@ Başlamadan önce telefonuna ücretsiz **nRF Connect for Mobile** ([Android](htt
 3. **Yedek Al & Yazdır:**
    - `pc_app` klasöründeki **`BeytuRingManager.exe`** uygulamasını aç ve sağ üstten **⚡ Yedek / Güncelle** bölümüne gir.
    - *(Önerilen)* Önce **💾 Mevcut Yazılımı Yedekle** ile yüzüğünün orijinal yedeğini bilgisayarına kaydet.
-   - `firmware/beytu_ring_v2.2_flash_256kb.bin` dosyasını seçip **🚀 Yazdır & Doğrula** butonuna bas.
+   - `firmware/beytu_ring_v2.3_flash_256kb.bin` dosyasını seçip **🚀 Yazdır & Doğrula** butonuna bas.
    - İşlem bitince yüzük otomatik yeniden başlar. Artık ESP32'yi ve kesik kabloyu kaldırıp yüzüğünü normal bir USB-C kablosuyla veya Bluetooth üzerinden **`Beytu Ring`** adıyla kullanabilirsin! 💚
 
 ---
