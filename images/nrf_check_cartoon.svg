@@ -22,7 +22,7 @@
 
   <!-- Header -->
   <text x="560" y="40" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900">🔍 Yüklemeden Önce Kontrol Et: Yüzüğün Gerçek JieLi J06 mı?</text>
-  <text x="560" y="62" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Telefonuna ücretsiz "nRF Connect for Mobile" uygulamasını kur ve kasayı açmadan çip kimliğini 1 dakikada doğrula!</text>
+  <text x="560" y="62" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Telefonuna ücretsiz "nRF Connect for Mobile" uygulamasını kur ve çip kimliğini 1 dakikada doğrula!</text>
 
   <!-- ================= PANEL 1: SCANNER ================= -->
   <g transform="translate(26, 78)" filter="url(#shCard)">

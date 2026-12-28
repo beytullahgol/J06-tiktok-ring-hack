@@ -1,6 +1,6 @@
 # 💍 J06 TikTok Ring Hack — Beytu Ring v2.2 & Beytu Ring Studio
 
-Ucuz Çin malı **J06 TikTok BLE Yüzüğünü** (JieLi `AC6323A2 / BD19`) kapalı kutu kısıtlamalarından kurtarıp; **4 farklı donanım profili**, **tam özelleştirilebilir 7 tuş**, **Android & iPhone ekran klavyesi uyumluluğu**, **4 olaylı 8 adımlı LED Stüdyosu**, **Yüzüğümü Bul** ve **kasa açmadan tek tıkla USB-C yönetimi** sunan açık donanım projesidir!
+Ucuz Çin malı **J06 TikTok BLE Yüzüğünü** (JieLi `AC6323A2 / BD19`) kapalı kutu kısıtlamalarından kurtarıp; **4 farklı donanım profili**, **tam özelleştirilebilir 7 tuş**, **Android & iPhone ekran klavyesi uyumluluğu**, **4 olaylı 8 adımlı LED Stüdyosu**, **Yüzüğümü Bul** ve **tek tıkla USB-C yönetimi** sunan açık donanım projesidir!
 
 ---
 
@@ -36,7 +36,7 @@ Ucuz Çin malı **J06 TikTok BLE Yüzüğünü** (JieLi `AC6323A2 / BD19`) kapal
 
 Piyasada dış görünüşü birebir **J06** yüzüğe benzeyen fakat içinde tamamen farklı marka çip (Telink, PixArt, Phyplus, farklı JieLi ailesi vb.) bulunan çok sayıda klon vardır. **Yanlış modele yazılım yüklemek yüzüğü kullanılmaz hale getirebilir.**
 
-Kabloyu kesmeden ve yüzüğü açmadan önce telefonuna ücretsiz **nRF Connect for Mobile** ([Android / Google Play](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) veya [iOS / App Store](https://apps.apple.com/app/nrf-connect-for-mobile/id1054362403)) uygulamasını kurarak 1 dakikada uyumluluğu doğrulayabilirsin:
+Başlamadan önce telefonuna ücretsiz **nRF Connect for Mobile** ([Android / Google Play](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) veya [iOS / App Store](https://apps.apple.com/app/nrf-connect-for-mobile/id1054362403)) uygulamasını kurarak 1 dakikada uyumluluğu doğrulayabilirsin:
 
 ![nRF Connect ile J06 Uyumluluk Kontrolü](images/nrf_check_cartoon.svg)
 
@@ -65,11 +65,11 @@ Kabloyu kesmeden ve yüzüğü açmadan önce telefonuna ücretsiz **nRF Connect
 
 ---
 
-## 🔌 İlk Kurulum: Kasa Açmadan & Batarya Sökmeden Bağlantı
+## 🔌 İlk Kurulum: ESP32 & USB Kablo Bağlantısı
 
-Orijinal yazılımlı bir J06 yüzüğü ilk kez USB yükleme (`BD19 UBOOT1.00`) moduna almak için yüzüğün kasasını açmana veya bataryayı sökmene gerek yoktur — sadece **veri aktaran bir USB-A → USB-C kablosunun** ortasını soyup 3 telle ESP32'ye ek yapmak yeterlidir:
+Orijinal yazılımlı bir J06 yüzüğü ilk kez USB yükleme (`BD19 UBOOT1.00`) moduna almak için **veri aktaran bir USB-A → USB-C kablosunun** ortasını soyup 3 telle ESP32'ye ek yapman yeterlidir:
 
-![Kasa Açmadan 3-Kablo Bağlantı Şeması](images/wiring_cartoon.svg)
+![ESP32 ve USB Kablo Bağlantı Şeması](images/wiring_cartoon.svg)
 
 ### Kablo Bağlantı Tablosu
 

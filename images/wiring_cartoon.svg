@@ -31,7 +31,7 @@
 
   <!-- Title Banner -->
   <rect x="260" y="18" width="600" height="48" rx="24" fill="#0F172A" filter="url(#shadow)"/>
-  <text x="560" y="49" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">🔌 J06 Ring — Kasa Açmadan 3-Kablo UBOOT Bağlantısı</text>
+  <text x="560" y="49" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">🔌 J06 Ring — ESP32 &amp; USB Kablo Bağlantı Şeması</text>
 
   <!-- ================= LEFT: CARTOON LAPTOP ================= -->
   <g transform="translate(36, 170)" filter="url(#shadow)">
@@ -159,7 +159,7 @@
 
     <!-- Labels -->
     <rect x="-4" y="-12" width="206" height="36" rx="18" fill="#10B981" stroke="#0F172A" stroke-width="3"/>
-    <text x="99" y="11" text-anchor="middle" fill="#022C22" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">✅ Kasa Kapalı / Batarya Lehimli</text>
+    <text x="99" y="11" text-anchor="middle" fill="#022C22" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">✅ Sadece USB-C'den Takılı</text>
     <text x="99" y="325" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">J06 TikTok Ring</text>
     <text x="99" y="344" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">(JieLi AC6323A2 / BD19)</text>
   </g>

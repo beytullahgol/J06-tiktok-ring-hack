@@ -88,6 +88,6 @@
     <text x="168" y="232" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Beytu Ring Studio ile Yazdır</text>
     <text x="168" y="255" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">• Önce tek tıkla mevcut yedeğini al</text>
     <text x="168" y="275" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">• beytu_ring_v2.2_flash_256kb.bin yazdır</text>
-    <text x="168" y="295" text-anchor="middle" fill="#059669" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">• Artık kasa/ESP32 olmadan hep USB'den!</text>
+    <text x="168" y="295" text-anchor="middle" fill="#059669" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">• Artık ESP32 olmadan hep normal USB-C'den!</text>
   </g>
 </svg>
