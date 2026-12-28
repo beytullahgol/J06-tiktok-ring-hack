@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520">
+  <defs>
+    <linearGradient id="bgNrf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="50%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#FFFBEB"/>
+    </linearGradient>
+    <linearGradient id="nrfBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="shCard" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    <filter id="shPhone" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Main Canvas -->
+  <rect width="1120" height="520" rx="24" fill="url(#bgNrf)" stroke="#0F172A" stroke-width="4"/>
+
+  <!-- Header -->
+  <text x="560" y="40" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900">🔍 Yüklemeden Önce Kontrol Et: Yüzüğün Gerçek JieLi J06 mı?</text>
+  <text x="560" y="62" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Telefonuna ücretsiz "nRF Connect for Mobile" uygulamasını kur ve kasayı açmadan çip kimliğini 1 dakikada doğrula!</text>
+
+  <!-- ================= PANEL 1: SCANNER ================= -->
+  <g transform="translate(26, 78)" filter="url(#shCard)">
+    <rect width="338" height="366" rx="20" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+    <rect x="16" y="14" width="184" height="30" rx="15" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/>
+    <text x="108" y="34" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">1. TARA &amp; BAĞLAN</text>
+
+    <!-- Mini cartoon J06 ring with BT waves -->
+    <g transform="translate(260, 12)">
+      <circle cx="34" cy="24" r="18" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+      <circle cx="34" cy="24" r="7" fill="#334155" stroke="#38BDF8" stroke-width="2"/>
+      <path d="M 8 18 Q 2 24 8 30" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 1 13 Q -7 24 1 35" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Cartoon Phone 1 -->
+    <g transform="translate(39, 58)" filter="url(#shPhone)">
+      <rect width="260" height="226" rx="22" fill="#1E293B" stroke="#0F172A" stroke-width="4"/>
+      <rect x="102" y="7" width="56" height="5" rx="2.5" fill="#475569"/>
+      <!-- Screen -->
+      <rect x="10" y="18" width="240" height="196" rx="12" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+      <!-- App Top Bar -->
+      <rect x="10" y="18" width="240" height="36" rx="10" fill="url(#nrfBar)"/>
+      <rect x="10" y="42" width="240" height="12" fill="url(#nrfBar)"/>
+      <text x="22" y="39" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="900">nRF Connect</text>
+      <text x="238" y="39" text-anchor="end" fill="#E0F2FE" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">SCANNER</text>
+
+      <!-- Device Card -->
+      <rect x="18" y="62" width="224" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+      <!-- Mouse/BT icon -->
+      <circle cx="38" cy="84" r="13" fill="#06B6D4"/>
+      <text x="38" y="89" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">🖱️</text>
+      <text x="58" y="82" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="900">J06</text>
+      <text x="58" y="96" fill="#64748B" font-family="Consolas, monospace" font-size="9">XX:XX:XX:XX:XX:5F</text>
+
+      <!-- CONNECT button highlighted -->
+      <rect x="166" y="70" width="68" height="24" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-width="2.5"/>
+      <text x="200" y="86" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="900">CONNECT</text>
+      <text x="238" y="108" text-anchor="end" fill="#D97706" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="900">👆 Buna bas!</text>
+
+      <!-- Details rows -->
+      <line x1="26" y1="112" x2="234" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+      <text x="26" y="128" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Device type: <tspan fill="#0F172A" font-weight="900">LE only</tspan></text>
+      <text x="26" y="145" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Service UUID: <tspan fill="#0369A1" font-weight="900">0x1812</tspan> (HID)</text>
+      <text x="26" y="162" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Appearance: <tspan fill="#0F172A" font-weight="900">[961] Keyboard</tspan></text>
+      <rect x="26" y="172" width="208" height="22" rx="6" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.5"/>
+      <text x="130" y="187" text-anchor="middle" fill="#166534" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="900">✅ Complete Local Name: J06</text>
+    </g>
+
+    <text x="169" y="308" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">SCAN ile 'J06' Cihazını Bul</text>
+    <text x="169" y="328" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Yüzüğü aç, nRF Connect'te tara.</text>
+    <text x="169" y="346" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">'LE only' + '0x1812' görünce CONNECT'e bas.</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 370 260 L 386 260" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="382,250 396,260 382,270" fill="#0F172A"/>
+
+  <!-- ================= PANEL 2: CLIENT SERVICES ================= -->
+  <g transform="translate(391, 78)" filter="url(#shCard)">
+    <rect width="338" height="366" rx="20" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+    <rect x="16" y="14" width="206" height="30" rx="15" fill="#FBBF24" stroke="#0F172A" stroke-width="3"/>
+    <text x="119" y="34" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">2. JİELİ SERVİSLERİNİ GÖR</text>
+
+    <!-- Cartoon Phone 2 -->
+    <g transform="translate(39, 58)" filter="url(#shPhone)">
+      <rect width="260" height="226" rx="22" fill="#1E293B" stroke="#0F172A" stroke-width="4"/>
+      <rect x="102" y="7" width="56" height="5" rx="2.5" fill="#475569"/>
+      <!-- Screen -->
+      <rect x="10" y="18" width="240" height="196" rx="12" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+      <!-- App Top Bar -->
+      <rect x="10" y="18" width="240" height="34" rx="10" fill="url(#nrfBar)"/>
+      <rect x="10" y="40" width="240" height="12" fill="url(#nrfBar)"/>
+      <text x="22" y="39" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="900">J06  •  CONNECTED</text>
+      <text x="238" y="39" text-anchor="end" fill="#FEF08A" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="900">CLIENT</text>
+
+      <!-- Service list -->
+      <rect x="18" y="58" width="224" height="28" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.8"/>
+      <text x="26" y="71" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="900">Device Information</text>
+      <text x="26" y="82" fill="#1D4ED8" font-family="Consolas, monospace" font-size="9" font-weight="700">UUID: 0x180A  👉 (3. adımda aç!)</text>
+
+      <rect x="18" y="90" width="224" height="22" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+      <text x="26" y="104" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Battery Service <tspan fill="#64748B" font-family="Consolas, monospace" font-size="9">0x180F</tspan></text>
+
+      <rect x="18" y="116" width="224" height="22" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+      <text x="26" y="130" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Human Interface Device <tspan fill="#64748B" font-family="Consolas, monospace" font-size="9">0x1812</tspan></text>
+
+      <!-- Highlighted JieLi Vendor Services -->
+      <rect x="16" y="143" width="228" height="64" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+      <text x="26" y="160" fill="#14532D" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="900">✅ Unknown Service  <tspan fill="#15803D" font-family="Consolas, monospace">0xAE40</tspan></text>
+      <text x="26" y="177" fill="#14532D" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="900">✅ Unknown Service  <tspan fill="#15803D" font-family="Consolas, monospace">0xAE30</tspan></text>
+      <text x="130" y="198" text-anchor="middle" fill="#166534" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="900">🎯 JieLi Çip Parmak İzi!</text>
+    </g>
+
+    <text x="169" y="308" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">0xAE40 &amp; 0xAE30 Var mı?</text>
+    <text x="169" y="328" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">CLIENT sekmesinin en altına in.</text>
+    <text x="169" y="346" text-anchor="middle" fill="#B91C1C" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800">Bu iki servis yoksa farklı çiptir, yükleme!</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 735 260 L 751 260" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="747,250 761,260 747,270" fill="#0F172A"/>
+
+  <!-- ================= PANEL 3: DEVICE INFORMATION ================= -->
+  <g transform="translate(756, 78)" filter="url(#shCard)">
+    <rect width="338" height="366" rx="20" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+    <rect x="16" y="14" width="218" height="30" rx="15" fill="#00E676" stroke="#0F172A" stroke-width="3"/>
+    <text x="125" y="34" text-anchor="middle" fill="#022C22" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">3. ÜRETİCİ ADINI OKU</text>
+
+    <!-- Cartoon Phone 3 -->
+    <g transform="translate(39, 58)" filter="url(#shPhone)">
+      <rect width="260" height="226" rx="22" fill="#1E293B" stroke="#0F172A" stroke-width="4"/>
+      <rect x="102" y="7" width="56" height="5" rx="2.5" fill="#475569"/>
+      <!-- Screen -->
+      <rect x="10" y="18" width="240" height="196" rx="12" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+      <!-- App Top Bar -->
+      <rect x="10" y="18" width="240" height="34" rx="10" fill="url(#nrfBar)"/>
+      <rect x="10" y="40" width="240" height="12" fill="url(#nrfBar)"/>
+      <text x="22" y="39" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="900">Device Information (0x180A)</text>
+
+      <!-- Row 1: Manufacturer Name -->
+      <rect x="16" y="58" width="228" height="52" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+      <text x="24" y="73" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="800">Manufacturer Name (0x2A29)</text>
+      <text x="24" y="96" fill="#14532D" font-family="Consolas, monospace" font-size="15" font-weight="900">zhuhai_jieli</text>
+      <!-- Read arrow icon -->
+      <circle cx="226" cy="84" r="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+      <text x="226" y="89" text-anchor="middle" fill="#15803D" font-size="13" font-weight="900">↓</text>
+
+      <!-- Row 2: Model Number -->
+      <rect x="16" y="116" width="228" height="46" rx="8" fill="#ECFDF5" stroke="#22C55E" stroke-width="2"/>
+      <text x="24" y="131" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="800">Model Number (0x2A24)</text>
+      <text x="24" y="151" fill="#065F46" font-family="Consolas, monospace" font-size="14" font-weight="900">hid_mouse</text>
+      <circle cx="226" cy="139" r="11" fill="#FFFFFF" stroke="#22C55E" stroke-width="2"/>
+      <text x="226" y="144" text-anchor="middle" fill="#15803D" font-size="12" font-weight="900">↓</text>
+
+      <!-- Row 3: Revisions -->
+      <rect x="16" y="168" width="228" height="38" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="24" y="183" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700">HW / FW / SW Revision:</text>
+      <text x="24" y="198" fill="#0F172A" font-family="Consolas, monospace" font-size="11" font-weight="800">0.0.1  |  Serial: 000000</text>
+    </g>
+
+    <text x="169" y="308" text-anchor="middle" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900">Sağdaki (↓) Oklarına Dokun!</text>
+    <text x="169" y="328" text-anchor="middle" fill="#15803D" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800">✅ "zhuhai_jieli" + "hid_mouse" = Uyumlu!</text>
+    <text x="169" y="346" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Farklı üretici çıkarsa bu yazılımı yükleme.</text>
+  </g>
+
+  <!-- ================= BOTTOM FINAL SAFETY BANNER ================= -->
+  <g transform="translate(26, 458)">
+    <rect width="1068" height="44" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+    <text x="534" y="27" text-anchor="middle" fill="#92400E" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="900">🛡️ KESİN DONANIM KİLİDİ: USB moduna geçince PC'de tam olarak "BD19 UBOOT1.00" görmelisin! (BR23 / BR25 / BD29 görürsen YAZDIRMA!)</text>
+  </g>
+</svg>

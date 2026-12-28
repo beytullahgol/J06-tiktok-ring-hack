@@ -32,6 +32,39 @@ Ucuz Çin malı **J06 TikTok BLE Yüzüğünü** (JieLi `AC6323A2 / BD19`) kapal
 
 ---
 
+## 🔍 Uyumluluk Kontrolü (Yüklemeden Önce Mutlaka Yap!)
+
+Piyasada dış görünüşü birebir **J06** yüzüğe benzeyen fakat içinde tamamen farklı marka çip (Telink, PixArt, Phyplus, farklı JieLi ailesi vb.) bulunan çok sayıda klon vardır. **Yanlış modele yazılım yüklemek yüzüğü kullanılmaz hale getirebilir.**
+
+Kabloyu kesmeden ve yüzüğü açmadan önce telefonuna ücretsiz **nRF Connect for Mobile** ([Android / Google Play](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) veya [iOS / App Store](https://apps.apple.com/app/nrf-connect-for-mobile/id1054362403)) uygulamasını kurarak 1 dakikada uyumluluğu doğrulayabilirsin:
+
+![nRF Connect ile J06 Uyumluluk Kontrolü](images/nrf_check_cartoon.svg)
+
+### Adım Adım Kontrol Listesi
+
+1. **Tara & Bağlan (`SCANNER` sekmesi):**
+   - Yüzüğü aç, telefonunda Bluetooth ve Konum izinlerini verip **nRF Connect** uygulamasında **SCAN** başlat.
+   - Listede **`J06`** adıyla çıkan cihazı bul (`Device type: LE only`, `Service UUID: 0x1812`, `Appearance: [961] Keyboard`) ve yanındaki **`CONNECT`** butonuna bas.
+2. **JieLi Servislerini Doğrula (`CLIENT` sekmesi):**
+   - Bağlandıktan sonra servis listesinin en altına kaydır.
+   - Aşağıdaki **JieLi'ye özgü iki servisi** mutlaka görmelisin:
+     - `Unknown Service` — **`0xAE40`** *(içinde `0xAE41`, `0xAE42`)*
+     - `Unknown Service` — **`0xAE30`** *(içinde `0xAE01`–`0xAE05`, `0xAE10`)*
+3. **Üretici & Model Adını Oku (`Device Information — 0x180A`):**
+   - **`Device Information (0x180A)`** satırına dokunup genişlet ve sağdaki **aşağı ok (`↓`)** ikonlarına basarak değerleri oku:
+
+| Kontrol Alanı (UUID) | Uyumlu Yüzükte Görünmesi Gereken Değer | Farklı Çıkarsa |
+|---|---|---|
+| **Cihaz Adı (`0x2A00`)** | `J06` | Klon/farklı model olabilir |
+| **Manufacturer Name (`0x2A29`)** | **`zhuhai_jieli`** | ❌ **UYUMSUZ — Yükleme!** |
+| **Model Number (`0x2A24`)** | **`hid_mouse`** | ⚠️ Farklı donanım düzeni olabilir |
+| **HW / FW / SW Rev (`0x2A27/26/28`)** | `0.0.1` *(Serial: `000000`)* | Bilgi amaçlı |
+| **Özel Servisler** | **`0xAE40`** ve **`0xAE30`** mevcut | ❌ **UYUMSUZ — Yükleme!** |
+
+> 🛡️ **Nihai Donanım Kilidi (USB Aşamasında):** `nRF Connect` testi çipin **Zhuhai JieLi** olduğunu doğrular. ESP32 ile USB moduna girdiğinde Windows'ta tam olarak **`BD19 UBOOT1.00`** diskini görmen çipin doğru aile (`AC6323A2 / BD19`) olduğunu kesinleştirir. Eğer `BR23`, `BR25`, `BD29` gibi farklı bir kod görürsen **ASLA bu yazılımı yazdırma!** Ayrıca yazdırmadan önce mutlaka **Mevcut Yazılımı Yedekle (`.bin`)** adımını uygula.
+
+---
+
 ## 🔌 İlk Kurulum: Kasa Açmadan & Batarya Sökmeden Bağlantı
 
 Orijinal yazılımlı bir J06 yüzüğü ilk kez USB yükleme (`BD19 UBOOT1.00`) moduna almak için yüzüğün kasasını açmana veya bataryayı sökmene gerek yoktur — sadece **veri aktaran bir USB-A → USB-C kablosunun** ortasını soyup 3 telle ESP32'ye ek yapmak yeterlidir:
