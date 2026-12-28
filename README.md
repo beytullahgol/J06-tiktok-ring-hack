@@ -87,5 +87,18 @@ Başlamadan önce telefonuna ücretsiz **nRF Connect for Mobile** ([Android](htt
 
 ---
 
+## 🎛️ Kurulum Sonrası: Beytu Ring Studio Kontrol Paneli
+
+Kurulumu tamamladığında artık yüzüğünü **`BeytuRingManager.exe`** (Beytu Ring Studio) kontrol panelinden hem **normal USB-C kablosuyla** hem de **Bluetooth üzerinden** dilediğin zaman özelleştirebilirsin:
+
+![Beytu Ring Studio Kontrol Paneli](images/pc_app_screenshot.png)
+
+- Sol taraftan **kullanım modunu** veya hazır şablonları (**PowerPoint, E-Kitap, Müzik, Kamera**) seç.
+- Ortadaki yüzük üzerinde değiştirmek istediğin **tuşa tıkla**, kısa ve uzun basış görevlerini belirle.
+- Sağdaki **LED Stüdyosu**'ndan açılış, bağlantı, kayıt ve tuş basımı ışık desenlerini tasarla.
+- **`Yüzüğe Güç Ver`** butonuna tıkla — tüm ayarlar anında yüzüğüne kaydedilsin!
+
+---
+
 ## ⚠️ Sorumluluk Reddi
 Yazılımı yüklemeden önce mutlaka uyumluluk kontrolünü yapın ve kendi yüzüğünüzün orijinal yedeğini alın. Tüm işlemler kullanıcının kendi sorumluluğundadır.
